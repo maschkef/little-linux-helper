@@ -3,7 +3,7 @@ module little-linux-helper-gui
 go 1.26.0
 
 require (
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/gofiber/fiber/v2 v2.52.16
 	github.com/gofiber/websocket/v2 v2.2.1
 	golang.org/x/crypto v0.62.0
